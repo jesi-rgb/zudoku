@@ -73,7 +73,7 @@ You'll need a Supabase project. If you don't have one,
    Add `@supabase/supabase-js` to your project dependencies:
 
    ```bash
-   npm install @supabase/supabase-js @supabase/auth-ui-shared @supabase/auth-ui-react
+   npm install @supabase/supabase-js
    ```
 
 </Stepper>
@@ -217,8 +217,8 @@ CREATE TRIGGER on_auth_user_created
 5. **CORS Errors**: Check that your site's domain is properly configured in Supabase's allowed URLs
    under **Authentication** → **URL Configuration**.
 
-6. **Authentication Not Working**: Make sure you have installed all required dependencies:
-   `@supabase/supabase-js`, `@supabase/auth-ui-react`, and `@supabase/auth-ui-shared`.
+6. **Authentication Not Working**: Make sure you have installed `@supabase/supabase-js` in your
+   project dependencies.
 
 ## Next Steps
 
